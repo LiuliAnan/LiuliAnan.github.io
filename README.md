@@ -1,28 +1,9 @@
-# 刘洺远的个人作品集
+# Mingyuan Liu · 刘洺远
 
-面向 AI 应用开发、LLM 应用与 Python 后端岗位的个人作品集网站。
+[English and Chinese portfolio](https://liulianan.github.io/) featuring game automation and Python-to-C++ migration.
 
-## 本地预览
+个人网站收录游戏智能体与 Python 到 C++ 的代码迁移项目，支持中英文切换。
 
-```bash
-pnpm install
-pnpm dev
-```
+## Local development
 
-## 发布到 GitHub Pages
-
-1. 在 GitHub 新建公开仓库 `LiuliAnan.github.io`。
-2. 将本目录代码推送到仓库的 `main` 或 `master` 分支。
-3. 打开仓库的 **Settings → Pages**。
-4. 将 **Source** 设为 **GitHub Actions**。
-5. 等待 Actions 中的部署任务完成。
-
-发布地址为：<https://liulianan.github.io>
-
-每次推送到 `main` 或 `master` 分支后，网站会自动重新构建和发布。
-
-## 内容入口
-
-- 页面内容：`src/pages/index.astro`
-- 全局样式：`src/styles/global.css`
-- 自动部署：`.github/workflows/deploy.yml`
+Run `npm ci` and `npm run dev` to preview the site. Run `npm run build` to generate the static site in `dist/`.
